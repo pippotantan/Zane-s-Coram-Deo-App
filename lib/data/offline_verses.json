@@ -1,0 +1,46 @@
+{
+  "verses": [
+    {
+      "reference": "Psalm 118:24",
+      "text": "This is the day the LORD has made; let us rejoice in it and be glad.",
+      "translation": "NABRE",
+      "category": "Morning prayer"
+    },
+    {
+      "reference": "Philippians 4:13",
+      "text": "I have the strength for everything through him who empowers me.",
+      "translation": "NABRE",
+      "category": "Strength & hope"
+    },
+    {
+      "reference": "Matthew 5:7",
+      "text": "Blessed are the merciful, for they will be shown mercy.",
+      "translation": "NABRE",
+      "category": "Love & forgiveness"
+    },
+    {
+      "reference": "Isaiah 41:10",
+      "text": "Do not fear: I am with you; do not be anxious: I am your God.",
+      "translation": "NABRE",
+      "category": "Encouragement"
+    }
+  ]
+}
+
+[
+  {
+    "reference": "Psalm 23:1",
+    "content": "The Lord is my shepherd; I shall not want.",
+    "translation": "DRB"
+  },
+  {
+    "reference": "Matthew 5:9",
+    "content": "Blessed are the peacemakers: for they shall be called the children of God.",
+    "translation": "DRB"
+  },
+  {
+    "reference": "Philippians 4:13",
+    "content": "I can do all things through Christ who strengthens me.",
+    "translation": "DRB"
+  }
+]

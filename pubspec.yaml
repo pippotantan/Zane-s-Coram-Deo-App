@@ -1,0 +1,56 @@
+name: coram_deo
+description: A Catholic Bible alarm app built in Flutter.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.2
+  share_plus: ^12.0.1
+  http: ^1.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.5
+  uuid: ^4.5.2
+  flutter_local_notifications: ^19.5.0
+  android_alarm_manager_plus: ^5.0.0
+  timezone: ^0.10.1
+  flutter_timezone: ^5.0.1
+  permission_handler: ^11.3.1
+  file_picker: ^8.1.4
+  just_audio: ^0.9.40
+  vibration: ^3.1.4
+  flutter_riverpod: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_icons:
+  android:
+    generate: true
+  ios:
+    generate: true
+  macos:
+    generate: true
+  windows:
+    generate: true
+  linux:
+    generate: true
+  web:
+    generate: true
+  image_path: "assets/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/example_alarm.mp3
+    - lib/data/offline_verses.json
+    - assets/app_icon.png
